@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "caveman@caveman": true,
+    "small-business@synced": false,
+    "sales@synced": false,
+    "equity-research@synced": false,
+    "superpowers@synced": false
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman",
+        "ref": "v5.1.0"
+      }
+    }
+  },
+  "env": {
+    "DO_NOT_TRACK": "1",
+    "CAVEMAN_TELEMETRY": "0"
+  }
+}
